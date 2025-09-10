@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home - Nikitha Biju Karotupara</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      background-color: #fce4ec; /* baby pink background */
+      color: #222;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    header {
+      background-color: #ad1457; /* deeper pink for header */
+      color: #fce4ec;
+      text-align: center;
+      padding: 2rem 1rem;
+      box-shadow: 0 4px 12px rgba(173, 20, 87, 0.5);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      letter-spacing: 1.3px;
+    }
+
+    nav {
+      margin-top: 0.8rem;
+    }
+
+    nav a {
+      display: inline-block;
+      margin: 0 0.6rem;
+      padding: 0.7rem 1.3rem;
+      background-color: #d81b60; /* bright pink */
+      color: #fce4ec;
+      text-decoration: none;
+      font-weight: 600;
+      border-radius: 0.6rem;
+      transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+      font-family: 'Inter', sans-serif;
+      box-shadow: 0 3px 6px rgba(216, 27, 96, 0.5);
+    }
+
+    nav a:hover {
+      background-color: #880e4f; /* darker pink */
+      transform: scale(1.1);
+      box-shadow: 0 6px 12px rgba(136, 14, 79, 0.7);
+    }
+
+    main {
+      flex-grow: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 3rem 1rem;
+      animation: fadeInUp 1.4s ease forwards;
+    }
+
+    .content-card {
+      background-color: #ffffff; /* solid white */
+      border-radius: 1.2rem;
+      box-shadow: 0 12px 35px rgba(172, 20, 87, 0.15);
+      max-width: 700px;
+      padding: 3rem 3.5rem;
+      color: #4a148c;
+      font-size: 1.25rem;
+      line-height: 1.7;
+      text-align: center;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      transition: transform 0.3s ease;
+    }
+
+    .content-card strong {
+      font-weight: 700;
+      color: #880e4f;
+    }
+
+    .content-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 50px rgba(172, 20, 87, 0.3);
+    }
+
+    footer {
+      background-color: #ad1457;
+      color: #fce4ec;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      box-shadow: 0 -2px 10px rgba(173, 20, 87, 0.4);
+      font-family: 'Inter', sans-serif;
+      letter-spacing: 0.05em;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      nav a {
+        padding: 0.6rem 1rem;
+        margin: 0 0.4rem;
+        font-size: 1rem;
+      }
+
+      .content-card {
+        padding: 2rem 2rem;
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to My Personal Website</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="content-card">
+      <p>Hey there! 👋 I'm <strong>Nikitha Biju Karotupara</strong>, a passionate B.Tech student specializing in CSE with AI & ML at Christ (Deemed to be University), Bengaluru.</p>
+      <p>I love building smart systems, exploring new technologies, and creating impact with code. This personal website is a glimpse into my academic journey, projects, and more.</p>
+      <p>Feel free to explore the site — I'm excited to share my world with you! 🚀</p>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Nikitha Biju Karotupara | Crafted with ❤️ using HTML & CSS
+  </footer>
+
+</body>
+</html>
